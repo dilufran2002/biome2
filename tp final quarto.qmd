@@ -1,0 +1,373 @@
+---
+title: "grupo8"
+format: html
+editor: visual
+---
+
+## 1-Introducción
+
+Los hongos son organismos heterótrofos con funciones cruciales para el ecosistema porque descomponen la materia orgánica, reciclan nutrientes esenciales y ayudan a regular el ciclo del carbono, además de ser vitales para el crecimiento de distintas plantas.
+
+Los macrohongos, en particular, son valorados en la dieta tradicional por su alto contenido proteico, bajo contenido en grasas y alto contenido en grasas poliinsaturadas. Además, especies cultivadas industrialmente como Agaricus, Lentinula, Pleurotus, Auricularia, Volvariella, Flammulina y Tremella son reconocidas por sus compuestos bioactivos (fenólicos, polisacáridos y proteínas) que les confieren propiedades inmunomoduladoras, antiinflamatorias, anticancerígenas y antioxidantes, atrayendo la atención como alimentos funcionales y medicinas tradicionales (Mizuno & Minato, 2024; Öztürk et al., 2015).
+
+Si bien se registran más de 1100 hongos silvestres comestibles (HSC), la búsqueda de nuevas especies es crucial para ampliar la disponibilidad del producto, complementar la nutrición de las poblaciones rurales y favorecer el aprovechamiento de la diversidad local (Boa, 2005; Omarini et al., 2009, citado en Sanchez-Ocampo et al., 2022)
+
+El género Hohenbuehelia Schulzer (Pleurotaceae), grupo hermano de las gírgolas (Pleurotus spp.) (Vlasenko et al., 2022), se distingue por su hábito de crecer sobre ramas muertas, madera podrida, tocones, corteza o tallos herbáceos ((Holec & Zehnálek, 2020, citado en Küçükaydın et al., 2024). Presenta basidiomas carnosos, comestibles y con potencial para su cultivo. En el caso de un hongo nativo poco estudiado como es Hohenbuehelia, conocer las condiciones fisiológicas adecuadas para el crecimiento del micelio en el menor tiempo posible es primordial ya que es un indicador importante del potencial que tiene cada cepa y define los tiempos necesarios para el cultivo de las diferentes especies (Lechner et al., 2002). Además, este tipo de ensayos adquiere especial relevancia, ya que permite generar información básica sobre su fisiología, ecología, potencial biotecnológico y es fundamental para lograr una producción exitosa de basidiomas. La temperatura es uno de los principales factores que afectan la tasa de crecimiento micelial, por lo que conocer su influencia es esencial para comprender su rango térmico óptimo y su capacidad de adaptación a diferentes condiciones ambientales.
+
+En este trabajo se llevó a cabo un ensayo con el objetivo de evaluar el crecimiento de 16 cepas nativas silvestres y determinar cuál es la temperatura óptima para su incubación partiendo de la base que estudios previos demostraron que H. myxotricha es un hongo mesófilo y que el mejor crecimiento micelial se observó a 25ºC (Barshteyn, 2020) pero que el crecimiento máximo de H. petaloides fue 30°C. 
+
+## **2-OBJETIVOS, HIPÓTESIS Y PREDICCIONES**
+
+El objetivo principal es determinar la influencia de la temperatura en el crecimiento micelial de distintas cepas de Hohenbuehelia spp.
+
+En el presente estudio se postula la hipótesis de que la temperatura óptima para el crecimiento micelial de la especie Hohenbuehelia es a 25ºC, por lo que a esta temperatura se espera una mayor tasa de expansión del micelio en comparación con temperaturas ligeramente inferiores (23 °C) o superiores (28 °C).
+
+Se espera observar que las 16 cepas estudiadas presenten una tasa de crecimiento mayor al ser incubadas a 25 °C, mientras que a 23 °C y 28 °C se observarán tasas de crecimiento significativamente menores.
+
+Además, se comprobará que la magnitud del efecto podrá variar entre cepas, pero la tendencia general será consistente con la hipótesis.
+
+### **3-MATERIALES Y MÉTODOS**
+
+3.1 Diseño Experimental
+
+Se midió el crecimiento micelial de 16 cepas de Hohenbuehelia spp (cepas 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 y 17) a 16 tiempos en un período de 35 días: 0, 3, 5, 7, 10, 12, 14, 17, 19, 21, 24, 26, 28, 31, 33, 35 días. Cada cepa se inoculó en 9 placas de Petri, distribuidas en tres temperaturas de incubación: 23 °C, 25 °C y 28 °C (3 réplicas por temperatura). La medición del diámetro del micelio se realizó trazando 3 transectas en distintas direcciones sobre la misma placa en cada uno de los días establecidos.
+
+3.2 Modelo estadístico
+
+El presente estudio es de tipo experimental, donde la unidad experimental es cada placa inoculada con una cepa de Hohenbuehelia spp. La variable respuesta es el diámetro del micelio (mm) que fue medido a los tiempos 10, 12, 14, 17 y 19 días, en 3 placas de cultivo para cada cepa para cada temperatura (3 réplicas) y las mediciones de crecimiento micelial en las 3 transectas por placa se promediaron. Como variables explicativas fijas se incluyeron la Cepa (cualitativa, 16 niveles), el Tiempo medido en días (cuantitativa) y la Temperatura (tratada como factor, 3 niveles: 23, 25 y 28°C). 
+
+Para la evaluación del crecimiento micelial de dichas cepas, se empleó un Diseño de Medidas Repetidas (DMR). Debido a esto, se planteó un modelo de regresión lineal marginal con una matriz de covarianza autorregresiva continua de orden 1. El análisis estadístico de los datos obtenidos fue llevado a cabo utilizando el programa estadístico R (R Core Team).
+
+-   Modelo teórico propuesto: 
+
+Diámetro(mm)=β0​+β1​Cepa2i​+β2​Cepa3i​+β3​Cepa4i​+β4​Cepa5i​+β5​Cepa7i​+β6​Cepa8i​+β7​Cepa10i​+β8​Cepa11i​+β9​Cepa12i​+β10​Cepa13i​+β11​Cepa14i​+β12​Cepa15i​+β13​Cepa16i​+β14​Cepa17i​+β15​Temp25i​+β16​Temp28i​+β17​tiempoi​+β18​Dia7i​+β19​Cepa2\*Temp25i​+β20​Cepa3\*Temp25i​+β21​Cepa4\*Temp25i​+β22​Cepa5\*Temp25i​+β23​Cepa7\*Temp25i​+β24​Cepa8\*Temp25i​+β25​Cepa10\*Temp25i​+β26​Cepa11\*Temp25i​+β27​Cepa12\*Temp25i​+β28​Cepa13\*Temp25i​+β29​Cepa14\*Temp25i​+β30​Cepa15\*Temp25i​+β31​Cepa16\*Temp25i​+β32​Cepa17\*Temp25i​+β33​Cepa2\*Temp28i​+β34​Cepa3\*Temp28i​+β35​Cepa4\*Temp28i​+β36​Cepa5\*Temp28i​+β37​Cepa7\*Temp28i​+β38​Cepa8\*Temp28i​+β39​Cepa10\*Temp28i​+β40​Cepa11\*Temp28i​+β41​Cepa12\*Temp28i​+β42​Cepa13\*Temp28i​+β43​Cepa14\*Temp28i​+β44​Cepa15\*Temp28i​+β45​Cepa16\*Temp28i​+β46​Cepa17\*Temp28i​+β47​Cepa2\*tiempoi​+β48​Cepa3\*tiempoi​+β49​Cepa4\*tiempoi​+β50​Cepa5\*tiempoi​+β51​Cepa7\*tiempoi​+β52​Cepa8\*tiempoi​+β53​Cepa10\*tiempoi​+β54​Cepa11\*tiempoi​+β55​Cepa12\*tiempoi​+β56​Cepa13\*tiempoi​+β57​Cepa14\*tiempoi​+β58​Cepa15\*tiempoi​+β59​Cepa16\*tiempoi​+β60​Cepa17\*tiempoi​+β61​Temp25\*tiempoi​+β62​Temp28\*tiempoi​+β63​Cepa2\*Temp25\*tiempoi​+β64​Cepa3\*Temp25\*tiempoi​+β65​Cepa4\*Temp25\*tiempoi​+β66​Cepa5\*Temp25\*tiempoi​+β67​Cepa7\*Temp25\*tiempoi​+β68​Cepa8\*Temp25\*tiempoi​+β69​Cepa10\*Temp25\*tiempoi​+β70​Cepa11\*Temp25\*tiempoi​+β71​Cepa12\*Temp25\*tiempoi​+β72​Cepa13\*Temp25\*tiempoi​+β73​Cepa14\*Temp25\*tiempoi​+β74​Cepa15\*Temp25\*tiempoi​+β75​Cepa16\*Temp25\*tiempoi​+β76​Cepa17\*Temp25\*tiempoi​+β77​Cepa2\*Temp28\*tiempoi​+β78​Cepa3\*Temp28\*tiempoi​+β79​Cepa4\*Temp28\*tiempoi​+β80​Cepa5\*Temp28\*tiempoi​+β81​Cepa7\*Temp28\*tiempoi​+β82​Cepa8\*Temp28\*tiempoi​+β83​Cepa10\*Temp28\*tiempoi​+β84​Cepa11\*Temp28\*tiempoi​+β85​Cepa12\*Temp28\*tiempoi​+β86​Cepa13\*Temp28\*tiempoi​+β87​Cepa14\*Temp28\*tiempoi​+β88​Cepa15\*Temp28\*tiempoi​+β89​Cepa16\*Temp28\*tiempoi​+β90​Cepa17\*Temp28\*tiempoi​​  + εij 
+
+εij  \~ Normal (0, Σ j )
+
+Con matriz de correlación autoregresiva continua de primer orden 
+
+i = 1 a 45
+
+92 parámetros: 90 β + σ2 + ρ,
+
+siendo β el coeficiente de cada término, σ2  el error aleatorio y ρ un parámetro de autocorrelación.
+
+3.3 Estrategia analítica
+
+```{r}
+library(ggplot2) 
+library(car)     
+library(emmeans) 
+library(dplyr)    
+library(performance)
+library(sjPlot)
+library(emmeans)
+library(ggeffects)
+library(lme4)
+library(lmerTest)
+library(nlme)
+```
+
+Previo al modelado del crecimiento, la base de datos se sometió a una depuración y estructuración rigurosa. En primer lugar, se implementó el manejo de nulos y desbalanceo, eliminando las observaciones donde faltaba el diámetro del micelio.
+
+```{r}
+setwd("~/Datos joaco")
+
+Datos_temp <- read.csv("Inc_temp_long_LMT.csv", header = TRUE, na.strings = "N/A")
+
+summary(Datos_temp)
+head(Datos_temp)
+
+```
+
+Nos aseguramos que todas las variables esten como cualitativas (factor) y pasamos temperatura a factor porque no nos interesa hacer una regresión, ya que el crecimiento a 28°C puede ser menor que a 25°C. Si nos interesa hacer una regresión con el timpo, por eso sigue siendo cuantitativa.
+
+```{r}
+str(Datos_temp)
+Datos_temp$Obs<-as.factor(Datos_temp$Obs)
+Datos_temp$Cepa<-as.factor(Datos_temp$Cepa)
+Datos_temp$Placa<-as.factor(Datos_temp$Placa)
+Datos_temp$Temperatura<-as.factor(Datos_temp$Temperatura)
+Datos_temp$Transecta<-as.factor(Datos_temp$Transecta)
+
+
+```
+
+Se realiza un analisis exploratorio de los datos
+
+```{r}
+library(ggplot2)
+p <- ggplot(data = Datos_temp,
+            aes(x = Tiempo_dias,
+                y = Diametro_mm,
+                fill = Cepa)) +
+  geom_smooth(aes(group = Cepa, colour = Cepa), se = FALSE) +
+  facet_wrap(~Temperatura) +
+  labs(
+    x = "Tiempo (días)",
+    y = "Diámetro del micelio (mm)",
+    title = "Crecimiento micelial de cada cepa en el tiempo bajo cada temperatura"
+  ) +
+  theme_bw() +
+  theme(
+    plot.title = element_text(size = 10, hjust = 0.5),
+    axis.title.x = element_text(size = 10),
+    axis.title.y = element_text(size = 10),
+    axis.text.x  = element_text(size = 8),
+    axis.text.y  = element_text(size = 8), legend.key.size = unit(0.5, "lines")
+  )
+
+plot(p)
+```
+
+A pesar de que las mediciones se extendieron hasta el día 35, el análisis se centró exclusivamente en el periodo comprendido entre los días 7 y 20 del experimento. Esta delimitación se justifica por la naturaleza intrínseca del desarrollo fúngico: el crecimiento micelial sigue una curva sigmoidea, y lo que nos interesa comparar es la fase exponencial en donde el crecimiento es lineal. Como el crecimiento significativo no se inició de forma inmediata tras la siembra de la cepa, con el periodo inicial (días 0 a 6, aunque la última medición fue al día 5) caracterizado por una actividad mínima y muy similar en todas las cepas se tomó como covariable el diámetro medido al séptimo día, con el objetivo de corregir la falta de linealidad debida a esta fase de adaptación inicial del hongo y ajustar cada recta ya que ahora no comienzan desde el mismo punto (diámetro). El estudio se acortó hasta el día 20, debido a que, a partir de este momento, dicho gráfico reveló una disminución en la tasa de crecimiento, indicando la entrada en una fase de meseta o desaceleración. Este truncamiento temporal permitió focalizar la modelización en el intervalo entre los días mencionados, donde el crecimiento exhibía un patrón lineal robusto con el tiempo en función de las diferentes condiciones de Cepa y Temperatura, facilitando y garantizando una modelización precisa de la dinámica de crecimiento.
+
+```{r}
+# Cortar la base de datos al dia 20
+Datos2<- subset(Datos_temp,Tiempo_dias<= 20)
+
+ggplot(data = Datos2, aes(x = Tiempo_dias,
+                          y = Diametro_mm, 
+                          fill = Cepa)) +  geom_smooth(aes(group = Cepa, colour = Cepa), se = FALSE)+  labs(title = "Box-plot considerando tratamiento y tiempo", x = "Tiempo", y = "Respuesta") + 
+  facet_wrap(~Temperatura)  + theme_bw()
+
+
+# Cortar la base de datos al dia 7
+Datos7<- subset(Datos2,Tiempo_dias>= 7)
+library(ggplot2)
+ggplot(data = Datos7, aes(x = Tiempo_dias,
+                          y = Diametro_mm, 
+                          fill = Cepa)) +  geom_smooth(aes(group = Cepa, colour = Cepa), se = FALSE)+  labs(title = "Box-plot considerando tratamiento y tiempo", x = "Tiempo", y = "Respuesta") + 
+  facet_wrap(~Temperatura)  + theme_bw()
+
+
+library(ggplot2)
+p7_20 <- ggplot(data = Datos7,
+            aes(x = Tiempo_dias,
+                y = Diametro_mm,
+                fill = Cepa)) +
+  geom_smooth(aes(group = Cepa, colour = Cepa), se = FALSE) +
+  facet_wrap(~Temperatura) +
+  labs(
+    x = "Tiempo (días)",
+    y = "Diámetro del micelio (mm)",
+    title = "Crecimiento micelial de cada cepa en el tiempo bajo cada temperatura"
+  ) +
+  theme_bw() +
+  theme(
+    plot.title = element_text(size = 10, hjust = 0.5),
+    axis.title.x = element_text(size = 10),
+    axis.title.y = element_text(size = 10),
+    axis.text.x  = element_text(size = 8),
+    axis.text.y  = element_text(size = 8), legend.key.size = unit(0.5, "lines")
+  )
+
+plot(p7_20)
+str(Datos7)
+
+
+Datos7 <- Datos7 %>% filter(!is.na(Diametro_mm))
+```
+
+Para abordar la estructura temporal de este diseño, se especificó una Estructura de Correlación autorregresiva continua de orden 1, apropiada para tiempos no equidistantes. Esta estructura asume que la correlación entre las mediciones disminuye de forma exponencial a medida que aumenta la distancia temporal entre ellas, lo cual fue respaldado mediante un gráfico de correlaciones.
+
+```{r}
+# Armado de base de datos para ver correlacion entre tiempos
+library(reshape2)
+Datos_wide <- dcast(Datos7, formula= Transecta+ Placa +Temperatura+Cepa ~ Tiempo_dias, mean, value.var="Diametro_mm")
+str(Datos_wide)
+
+##Correlaciones
+
+Datos_correlaciones = Datos_wide[,5:10]
+plot(Datos_correlaciones)
+
+coef_corr <- round(cor(Datos_correlaciones, use = "pairwise.complete.obs"), 2)
+
+library(corrplot) 
+corrplot(coef_corr,
+         type="upper",
+         method = "number")
+
+head(coef_corr)
+
+# Ahora armamos un base de datos con la covariable
+Datos_basal<-melt(Datos_wide,
+                  id.vars= c("Transecta", "Placa","Temperatura", "Cepa", "7"),
+                  variable.name= "Tiempo_dias",
+                  value.name= "Diametro_mm")
+
+str(Datos_basal)
+Datos_basal <- Datos_basal %>% filter(!is.na(Diametro_mm))
+Datos_basal$Tiempo_dias<-as.numeric(as.character(Datos_basal$Tiempo_dias))
+str(Datos_basal)
+levels(as.factor(Datos_basal$Tiempo_dias))
+
+#Cambiamos el nombre de la columna 7 por Dia_7
+names(Datos_basal)[names(Datos_basal) == "7"] <- "Dia_7"
+
+names(Datos_basal)
+
+table(Datos_basal$Cepa,Datos_basal$Temperatura,Datos_basal$Tiempo_dias)
+```
+
+Adicionalmente, se observó que la Cepa 9 no presentaba datos de interacciones a la temperatura de 28°C, por lo que fue eliminada del análisis, resultando en un total de 15 cepas para el análisis final.
+
+```{r}
+Datos_basal <- Datos_basal %>%
+  filter(Cepa != 9)
+Datos_basal <- droplevels(Datos_basal) 
+```
+
+Un análisis exploratorio preliminar utilizando distintos modelos y distribuciones reveló una alta dispersión y falta de ajuste a los supuestos cuando dejábamos a la Placa como variable aleatoria y a las transectas anidadas a las placas (modelo aleatorio con ajuste marginal) . Con el objetivo de reducir el ruido y simplificar el modelado, se tomó la decisión metodológica de promediar el diámetro agrupando los datos por Cepa, Placa, Temperatura, Tiempo y Dia 7. Esta operación eliminó el nivel jerárquico de Transecta del análisis. El modelo final se ajustó sobre los datos promediados.
+
+Dado el diseño de medidas repetidas se planteó un modelo de regresión lineal marginal. La Parte Fija del modelo incluyó la interacción triple (Cepa \* Temperatura \* Tiempo) y la covariable del diámetro inicial (Día_7).
+
+```{r}
+library(dplyr)
+Datos_basal_prom <- Datos_basal %>%
+  group_by(Cepa, Placa, Temperatura, Tiempo_dias, Dia_7) %>%
+  summarise(
+    Diam_prom = mean(Diametro_mm, na.rm = TRUE),
+    .groups = "drop"
+  )
+str(Datos_basal_prom)
+
+#Se elegio Var Power porque es el que mejor modelo la varianza
+m2_prom <- gls(Diam_prom ~ Cepa*Temperatura*Tiempo_dias+Dia_7, correlation = corCAR1(form = ~ 1 | Placa), data=Datos_basal_prom,
+               weights = varPower()
+)
+
+```
+
+Luego se procedió a poner a prueba los supuestos de homocedasticidad, linealidad del tiempo y la normalidad de los errores.
+
+```{r}
+library(car)  # para qqPlot
+
+supuestos <- function(modelo) {      
+  
+  residuos  <- resid(modelo, type = "pearson")
+  predichos <- predict(modelo)
+  
+  par(mfrow = c(1, 2),
+      mar = c(5, 5, 6, 2),
+      cex.main = 1,
+      cex.lab  = 1,
+      cex.axis = 1)
+  
+  plot(predichos, residuos,
+       xlab = "Predichos",
+       ylab = "Residuos de Pearson",
+       main = "Grafico de dispersion:\nResiduos vs Predichos")
+  
+  qqPlot(residuos,
+         main = "QQ-Plot de Residuos")
+  
+  print(shapiro.test(residuos))
+}
+
+supuestos(m2_prom) 
+```
+
+```{r}
+library(car)  # para qqPlot
+
+supuestos <- function(modelo) {      
+  
+  residuos  <- resid(modelo, type = "pearson")
+  predichos <- predict(modelo)
+  
+  par(mfrow = c(1, 2),
+      mar = c(5, 5, 6, 2),
+      cex.main = 1,
+      cex.lab  = 1,
+      cex.axis = 1)
+  
+  plot(predichos, residuos,
+       xlab = "Predichos",
+       ylab = "Residuos de Pearson",
+       main = "Grafico de dispersion:\nResiduos vs Predichos")
+  
+  qqPlot(residuos,
+         main = "QQ-Plot de Residuos")
+  
+  print(shapiro.test(residuos))
+}
+
+supuestos(m2_prom) 
+
+```
+
+Al realizar un gráfico de dispersión de residuos vs. dichos se observó que la variabilidad no era constante , evidenciando la presencia de esta dispersión no uniforme. Ante este resultado, y dado que la matriz autorregresiva continua de orden 1 fue considerada la más apropiada, con el fin de optimizar la precisión de los errores estándar y la estructura de varianza residual, se decidió modelar la varianza utilizando las funciones exponencial (varExp) y de potencia (varPower). Se excluyó la función varIdent debido a que este enfoque incrementa significativamente el número de parámetros del modelo, lo que penaliza su parsimonia. Las alternativas seleccionadas (varExp y varPower) fueron preferidas por su mayor simplicidad de parámetros. Se seleccionó el modelo VarPower como el de mejor ajuste, mostrando una distribución sin patrones y plasmando la falta de evidencia para rechazar el supuesto de homocedasticidad.
+
+En cuanto a la evaluación del supuesto de normalidad de los errores, el gráfico de cuantiles (QQ plot) mostró una ligera desviación de la linealidad en sus extremos (inferior izquierdo y superior derecho). Esta observación sugiere un incumplimiento del supuesto.
+
+A pesar de que no fue posible satisfacer completamente todos los requisitos estadísticos del modelo, y al considerar que la estructura seleccionada (varpower y matriz AR(1)) demostró ser la más robusta y parsimoniosa según el AIC, se determinó que este era el modelo más apropiado y con la inferencia más fiable para la continuación del análisis.
+
+La estrategia analítica se centró en la evaluación y comparación de los efectos fijos del modelo, respetando el Principio de Marginalidad para la inclusión de términos. La inferencia global sobre la significancia de dichos efectos se llevó a cabo mediante un Análisis de la Varianza (ANOVA), basado en pruebas F.
+
+```{r}
+anova(m2_prom)
+```
+
+Dado que la interacción de tercer orden resultó ser estadísticamente significativa (p \< 0.05), se requirió una exploración detallada de este efecto complejo. Por consiguiente, se procedió a realizar comparaciones a posteriori de la interacción, específicamente a través de comparaciones de efectos simples. Este análisis desagregado es crucial para abordar directamente y con precisión la pregunta de investigación.
+
+```{r}
+
+# Comparaciones a posteriori.
+
+library(emmeans)
+options(emmeans= list(emmeans = list(infer = c(TRUE, F)),
+                      contrast = list(infer = c(TRUE, TRUE)))) # opciones de seteo de las opciones de salida
+
+
+pend_glm<-emtrends(m2_prom, pairwise~Temperatura|Cepa, var = "Tiempo_dias")
+comparaciones=summary(pend_glm$contrasts)
+comparaciones
+
+
+library(multcomp)
+cld(pend_glm)
+```
+
+```{r}
+pred2 <- ggpredict(m2_prom, terms = c("Tiempo_dias", "Temperatura", "Cepa"))
+
+
+ggplot(pred2, aes(x = x, y = predicted, color = group)) +
+  geom_point() + 
+  geom_line(aes(group = group))+facet_wrap(~ facet) +
+  theme_bw()
+```
+
+```{r}
+```
+
+#### **DISCUSIÓN** 
+
+En este trabajo se abordó el estudio de la relación entre el crecimiento micelial de distintas cepas de Hohenbuehelia spp. y la temperatura. El análisis permitió delimitar el rango térmico de crecimiento viable para las cepas estudiadas, a pesar de que los modelos no lograron reflejar completamente las predicciones iniciales. Específicamente, se logró identificar una temperatura óptima de crecimiento general en 25ºC para la mayoría de las cepas, lo cual indica su preferencia térmica mesófila.
+
+La caracterización de esta ventana térmica es de relevancia biológica y biotecnológica sustancial. Definir el rango de temperatura en el que estas cepas prosperan abre un amplio abanico para el desarrollo de protocolos de co-cultivo (o cultivo asociado) con otros hongos, bacterias o microorganismos de interés, al asegurar la compatibilidad de nicho. Esto no solo facilita la optimización de la eficiencia en procesos de producción micelial, sino que también enriquece la comprensión de la ecología térmica de Hohenbuehelia spp. y su potencial distribución en distintos hábitats, informando futuras estrategias de bioprospección y manejo fúngico.
+
+La estrategia de análisis debió enfrentar problemas de alta variabilidad en los datos iniciales, lo cual es común en estudios biológicos. Las decisiones metodológicas de modelar la varianza con la función exponencial y promediar las mediciones intra-placa (eliminando la variable Transecta) fueron pasos necesarios para obtener un modelo que se ajustara mejor a los supuestos subyacentes de la distribución normal y la varianza residual.
+
+La inclusión de Dia 7 como covariable ayuda a controlar las diferencias iniciales en el crecimiento de las cepas, mejorando la precisión del modelo. Asimismo,el uso de un modelo lineal marginal fue fundamental, ya que permite incorporar modelar la correlación temporal entre las observaciones, en este caso, la estructura de correlación autorregresiva continua de orden 1 refleja la expectativa biológica de que las mediciones de crecimiento tomadas en días cercanos están más fuertemente correlacionadas que aquellas separadas por un mayor intervalo de tiempo.
+
+El enfoque del estudio, evidenciado por las comparaciones a posteriori de pendientes y medias al Día 19, se centra en evaluar si la tasa de crecimiento y la magnitud final del crecimiento difieren en cada cepa crecida bajo las distintas temperaturas, lo cual es clave para verificar la hipótesis de que el crecimiento de la especie Hohenbuehelia es mayor a 25°C. Los resultados de estas comparaciones demuestran que el análisis permite cuantificar la magnitud del efecto (diferencias de pendientes o medias) e informar la significación estadística.
+
+En resumen, el protocolo estadístico priorizó el manejo adecuado de la heterogeneidad de la varianza a través de un modelo marginal y técnicas de modelado de varianza, lo que permitió realizar inferencias confiables sobre la influencia del tiempo y la temperatura en el crecimiento de las distintas cepas de la especie Hohenbuehelia.
+
+A partir de las limitaciones observadas en el presente estudio, se proponen las siguientes recomendaciones metodológicas y analíticas para investigaciones futuras:
+
+### Experimental
+
+-   Mediciones Térmicas: Establecer mediciones de temperatura en intervalos más equidistantes para una mejor resolución de la curva de crecimiento y una identificación más precisa del óptimo térmico.
+
+-   Método de Medición: Utilizar un método de medición del crecimiento más preciso que minimice el error experimental inherente.
+
+-   Diseño de Réplicas: Incrementar el número de placas de cultivo (réplicas) por condición para disminuir la variabilidad observada en el conjunto de datos y mejorar la potencia estadística del diseño.
+
+### Estadístico
+
+-   Modelos Aditivos Generalizados (GAM): Explorar el uso de Modelos Aditivos Generalizados (GAM). Estos modelos son particularmente útiles en casos donde se sospecha una leve no linealidad en la relación entre el tiempo y el crecimiento, ofreciendo una mayor flexibilidad en la forma funcional.
